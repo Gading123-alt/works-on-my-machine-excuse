@@ -4,15 +4,17 @@
 [![rank](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/Gading123-alt/works-on-my-machine-excuse/rank.svg)](https://make.fun/bounty/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
 [![reward](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/Gading123-alt/works-on-my-machine-excuse/reward.svg)](https://make.fun/bounty/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
 
-One line, 190 of 200 characters: the excuse after "it works on my machine" — a seeded user of one, an October feature flag and a Jakarta clock on localhost, versus 40,000 strangers and the CFO watching checkout spin at 2:47 a.m. in production.
+The excuse after "it works on my machine", in one line (193 of 200 characters): everything was hardcoded — user ID 4471, today's date, demo answer 42 — until production at 3:07 a.m. introduced other users, tomorrow, and a CFO who clicked 'Export' twice.
 
-> Localhost trusted me: one seeded user, an October feature flag, and a clock set to Jakarta; production at 2:47 a.m. had 40,000 strangers, no flag, and our CFO watching checkout spin forever.
+> It works on my machine because I hardcoded my user ID 4471, today's date, and the demo answer 42; at 3:07 a.m. production introduced other users, tomorrow, and a CFO who clicked 'Export' twice.
 
 ## Run it
 
 ```sh
-python3 main.py && cat /output/entry.txt
+python3 main.py
 ```
+
+Writes the line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`), mode 0644, byte-identical on every run. Standard library only.
 
 ---
 
